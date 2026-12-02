@@ -53,5 +53,6 @@ $resultat = mysqli_query($connexio, $sql);
 </head>
 <body>
     
+    
 </body>
 </html>
